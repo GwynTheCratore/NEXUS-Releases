@@ -3,7 +3,7 @@
 This repository is the public distribution channel for the NEXUS desktop application.
 
 - **Download:** open the [Releases](https://github.com/GwynTheCratore/NEXUS-Releases/releases) page.
-- **Updates:** installed Windows desktop clients check this repository for signed release metadata and new versions.
+- **Updates:** installed Windows desktop clients check this repository for update metadata and new versions.
 - **Source code:** the NEXUS source repository remains private and is not published here.
 
 ## Installation
